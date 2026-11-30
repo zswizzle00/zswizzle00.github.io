@@ -50,7 +50,7 @@ a:hover { text-decoration: underline; }
 .nav a { color: var(--muted); display: flex; }
 .nav a:hover { color: var(--text); text-decoration: none; }
 
-main { padding-top: 48px; padding-bottom: 64px; min-height: calc(100vh - 140px); }
+main.wrap { padding-top: 48px; padding-bottom: 64px; min-height: calc(100vh - 140px); }
 
 /* Home */
 .intro h1 { font-size: 34px; line-height: 1.2; margin: 0 0 14px; letter-spacing: -0.02em; }
