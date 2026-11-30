@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>Hi, I'm Zack.</h1>
+  <p>I work in security and run a homelab that is always one change away from breaking. This is where I write up what I build, what I learn, and what went wrong.</p>
+</section>
+
+<h2 class="section-title">Recent posts</h2>
+{% include post-list.html posts=site.posts limit=5 %}
+<p class="more"><a href="{{ '/archive/' | relative_url }}">All posts &rarr;</a></p>
+
+<h2 class="section-title">Projects</h2>
+<div class="cards">
+  {% for p in site.data.projects limit:4 %}
+  <a class="card" href="{{ p.url }}"><h3>{{ p.name }}</h3><p>{{ p.summary }}</p><span class="lang">{{ p.lang }}</span></a>
+  {% endfor %}
+</div>

@@ -1,0 +1,16 @@
+- name: NexusTrace
+  url: https://github.com/zswizzle00/NexusTrace
+  lang: Python
+  summary: Self-hosted lookup tool for IPs, domains, URLs, hashes, e-mail and phone numbers. Checks threat intelligence and network sources in one place and shows which ones answered.
+- name: unraid
+  url: https://github.com/zswizzle00/unraid
+  lang: Shell
+  summary: Report-only health, update, backup, cleanup and media-library checks for an Unraid server, sent as one notification.
+- name: splunk-infra
+  url: https://github.com/zswizzle00/splunk-infra
+  lang: Shell, PowerShell
+  summary: Re-runnable scripts that build a Splunk indexer or cluster and install Universal Forwarders on Linux and Windows.
+- name: ghostty_config
+  url: https://github.com/zswizzle00/ghostty_config
+  lang: Shell
+  summary: My terminal setup (Ghostty, zsh, powerlevel10k and CLI tools) with one install script for macOS and Debian/Ubuntu.

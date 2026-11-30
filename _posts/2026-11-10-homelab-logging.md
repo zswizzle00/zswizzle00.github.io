@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "Getting the homelab into Splunk"
+summary: "Every host, the router and Cloudflare in one place, and two things I learned on the way."
+tags: [splunk, homelab]
 ---
 I finally pointed everything at one Splunk instance: the Proxmox containers, the Unraid
 box, the router and Cloudflare's logs for the public sites.

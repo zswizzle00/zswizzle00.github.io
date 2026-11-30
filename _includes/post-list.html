@@ -1,0 +1,12 @@
+{% assign lim = include.limit | default: 1000 %}
+<ul class="post-list">
+  {% for post in include.posts limit: lim %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+    <div>
+      <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {% if post.summary %}<p>{{ post.summary }}</p>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>

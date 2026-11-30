@@ -1,0 +1,10 @@
+---
+layout: page
+title: Posts
+permalink: /archive/
+---
+{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in years %}
+<h2 class="archive-year">{{ year.name }}</h2>
+{% include post-list.html posts=year.items %}
+{% endfor %}

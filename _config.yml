@@ -1,10 +1,12 @@
 title: zswizzle00
+tagline: Homelab notes, security tooling and whatever broke this week.
 description: Notes from a homelab, security tooling and whatever broke this week.
 author: Zack
-theme: minima
 url: https://zswizzle00.github.io
-minima:
-  social_links:
-    github: zswizzle00
-header_pages:
-  - about.md
+github: zswizzle00
+permalink: /:year/:month/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md
