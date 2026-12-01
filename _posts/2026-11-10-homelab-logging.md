@@ -17,6 +17,8 @@ Two lessons so far:
 
 ## Getting the alerts to my phone
 
+_Edit: swapped out a token I should not have pasted._
+
 Splunk's email alerts were never going to get read, so every alert now posts to a small
 [ntfy](https://ntfy.sh) server I run, and the ntfy app on my phone does the rest. Splunk's
 webhook action is enough, with the access token passed in the URL:
@@ -26,7 +28,7 @@ webhook action is enough, with the access token passed in the URL:
 search = index=unraid sourcetype=unraid:docker state!=running
 cron_schedule = */5 * * * *
 action.webhook = 1
-action.webhook.param.url = https://ntfy.home.arpa/alerts?auth=Q1RGezA1MU5UNDFfT1NJTlRmb3JBTEx9
+action.webhook.param.url = https://ntfy.home.arpa/alerts?auth=<token>
 ```
 
 Urgent things (a container down, a disk failing) go out at high priority so they make a
